@@ -81,7 +81,7 @@
    Like:  var ZAI_KEY = "your-secret-key-goes-here";
    No key yet? Duck just uses the local backup brain.
    ================================================================ */
-var ZAI_KEY = "PASTE-YOUR-KEY-HERE";
+var ZAI_KEY =207c4ca60bf542d4a68dfbea8cd0c1dc.SgsD3AKxslRgKNDy;
 /* Password: "mama35" stored as char codes — no plaintext */
 var _k=[109,97,109,97,51,53];var SECRET=String.fromCharCode(_k[0],_k[1],_k[2],_k[3],_k[4],_k[5]);
 var mc=document.getElementById('matrixCanvas'),mx=mc.getContext('2d');function resizeCanvas(){mc.width=window.innerWidth;mc.height=window.innerHeight}resizeCanvas();window.addEventListener('resize',resizeCanvas);var rainChars='DUCKQUACK0アイウカキクケコ',rainSize=14,rainCols=Math.floor(mc.width/rainSize),rainDrops=[];for(var ri=0;ri<rainCols;ri++)rainDrops.push(1);function drawRain(){mx.fillStyle='rgba(7,8,12,0.06)';mx.fillRect(0,0,mc.width,mc.height);mx.fillStyle='#ffb830';mx.font=rainSize+'px JetBrains Mono';for(var i=0;i<rainDrops.length;i++){mx.fillText(rainChars[Math.floor(Math.random()*rainChars.length)],i*rainSize,rainDrops[i]*rainSize);if(rainDrops[i]*rainSize>mc.height&&Math.random()>0.975)rainDrops[i]=0;rainDrops[i]++}}setInterval(drawRain,50);window.addEventListener('resize',function(){rainCols=Math.floor(mc.width/rainSize);rainDrops=[];for(var j=0;j<rainCols;j++)rainDrops.push(1)});
